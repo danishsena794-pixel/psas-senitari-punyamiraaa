@@ -1,0 +1,1799 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>PSAS Seni Tari Kelas VIII - CBT Interaktif</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              500: '#2563eb',
+              600: '#1d4ed8',
+              700: '#1e40af',
+            }
+          },
+          boxShadow: {
+            'card': '0 2px 12px -2px rgba(15, 23, 42, 0.06), 0 1px 4px -1px rgba(15, 23, 42, 0.04)',
+            'bar': '0 -4px 16px -2px rgba(15, 23, 42, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-slate-100 text-slate-800 font-sans antialiased selection:bg-blue-100 selection:text-blue-900 min-h-screen flex flex-col">
+
+  <!-- App Shell (Mobile-First Container) -->
+  <div id="app" class="w-full max-w-2xl mx-auto bg-white min-h-screen flex flex-col shadow-sm border-x border-slate-200/80 relative">
+
+    <!-- ==================== 1. HALAMAN AWAL (INTRO) ==================== -->
+    <section id="screen-intro" class="flex-1 flex flex-col justify-between p-5 sm:p-8">
+      <div>
+        <!-- App Bar Intro -->
+        <div class="flex items-center justify-between mb-6">
+          <div class="flex items-center gap-2.5">
+            <div class="w-10 h-10 rounded-2xl bg-blue-600 text-white flex items-center justify-center shadow-sm">
+              <!-- Icon Seni Tari / Topeng & Gerak -->
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 19V6l12-3v13M9 19c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zm12-3c0 1.105-1.343 2-3 2s-3-.895-3-2 1.343-2 3-2 3 .895 3 2zM9 10l12-3" />
+              </svg>
+            </div>
+            <div>
+              <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">CBT Latihan Ujian</span>
+              <h1 class="text-base font-bold text-slate-900 leading-tight">PSAS Seni Tari</h1>
+            </div>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-semibold border border-blue-100">
+            Kelas VIII
+          </span>
+        </div>
+
+        <!-- Hero Card -->
+        <div class="rounded-3xl bg-gradient-to-br from-blue-600 via-blue-600 to-blue-700 text-white p-6 mb-6 shadow-md">
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-white/15 text-xs font-medium mb-3">
+            <span class="w-2 h-2 rounded-full bg-emerald-300"></span>
+            Penilaian Sumatif Akhir Semester
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-2">
+            Seni Tari Kelas 8
+          </h2>
+          <p class="text-blue-100 text-sm leading-relaxed mb-5">
+            Uji pemahamanmu mengenai unsur utama & pendukung tari, gerak murni & maknawi, pola lantai, tari kreasi baru, hingga proses berkarya tari.
+          </p>
+
+          <!-- Info Badges -->
+          <div class="grid grid-cols-3 gap-2.5 bg-white/10 backdrop-blur-sm rounded-2xl p-3 border border-white/15">
+            <div class="text-center">
+              <div class="text-lg sm:text-xl font-bold">30</div>
+              <div class="text-[11px] text-blue-100">Total Soal</div>
+            </div>
+            <div class="text-center border-x border-white/15">
+              <div class="text-lg sm:text-xl font-bold">90</div>
+              <div class="text-[11px] text-blue-100">Menit</div>
+            </div>
+            <div class="text-center">
+              <div class="text-lg sm:text-xl font-bold">4</div>
+              <div class="text-[11px] text-blue-100">Tipe Soal</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rincian Paket Soal -->
+        <div class="rounded-2xl border border-slate-200 bg-slate-50/70 p-4 mb-5">
+          <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">Rincian Struktur Soal</h3>
+          <div class="space-y-2.5 text-sm">
+            <div class="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-slate-200/80">
+              <span class="font-medium text-slate-700">1. Pilihan Ganda (No. 1–20)</span>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-700">20 Soal</span>
+            </div>
+            <div class="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-slate-200/80">
+              <span class="font-medium text-slate-700">2. PG Kompleks Multi-Pilih (No. 21–24)</span>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-700">4 Soal</span>
+            </div>
+            <div class="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-slate-200/80">
+              <span class="font-medium text-slate-700">3. Benar / Salah 4 Pernyataan (No. 25–28)</span>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-sky-50 text-sky-700">4 Soal</span>
+            </div>
+            <div class="flex items-center justify-between bg-white px-3.5 py-2.5 rounded-xl border border-slate-200/80">
+              <span class="font-medium text-slate-700">4. Uraian Singkat (No. 29–30)</span>
+              <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-700">2 Soal</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Input Nama Siswa -->
+        <div class="mb-6">
+          <label for="student-name" class="block text-xs font-semibold text-slate-600 mb-1.5">
+            Nama Peserta Didik <span class="text-slate-400 font-normal">(Opsional)</span>
+          </label>
+          <input
+            type="text"
+            id="student-name"
+            placeholder="Contoh: Azzahra Putri - VIII A"
+            class="w-full px-4 py-3 rounded-2xl border border-slate-300 bg-white text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition"
+          />
+        </div>
+      </div>
+
+      <!-- Tombol Mulai -->
+      <div class="pt-2">
+        <button
+          id="btn-start"
+          type="button"
+          class="w-full py-3.5 px-6 rounded-2xl bg-blue-600 hover:bg-blue-700 active:scale-[0.99] text-white font-bold text-base shadow-md shadow-blue-600/20 transition flex items-center justify-center gap-2"
+        >
+          <span>Mulai Ujian Sekarang</span>
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 2. HALAMAN UJIAN (QUIZ) ==================== -->
+    <section id="screen-quiz" class="hidden flex-1 flex flex-col min-h-screen">
+      <!-- Sticky Top Header -->
+      <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-md border-b border-slate-200 px-4 py-3">
+        <div class="flex items-center justify-between gap-2">
+          <!-- Kiri: Judul & Progress -->
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="text-xs font-bold text-slate-900 truncate">PSAS Seni Tari VIII</span>
+              <span id="header-progress-text" class="text-[11px] font-semibold text-blue-600 bg-blue-50 px-2 py-0.5 rounded-full">
+                0/30 Dijawab
+              </span>
+            </div>
+            <!-- Progress Bar Tipis -->
+            <div class="w-32 sm:w-44 h-1.5 bg-slate-100 rounded-full overflow-hidden mt-1.5">
+              <div id="header-progress-bar" class="h-full bg-blue-600 rounded-full transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+
+          <!-- Kanan: Timer, Audio Toggle, Drawer Grid -->
+          <div class="flex items-center gap-1.5 sm:gap-2">
+            <!-- Timer Pill -->
+            <div id="timer-box" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-blue-50 text-blue-700 border border-blue-100 font-mono text-xs sm:text-sm font-bold">
+              <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <span id="timer-display">90:00</span>
+            </div>
+
+            <!-- Mute/Unmute Sound -->
+            <button
+              id="btn-sound"
+              type="button"
+              title="Suara Klik"
+              class="p-2 rounded-xl border border-slate-200 text-slate-600 hover:bg-slate-50 active:scale-95 transition"
+            >
+              <svg id="icon-sound-on" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.536 8.464a5 5 0 010 7.072m2.828-9.9a9 9 0 010 12.728M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15z" />
+              </svg>
+              <svg id="icon-sound-off" class="w-4 h-4 hidden text-slate-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5.586 15H4a1 1 0 01-1-1v-4a1 1 0 011-1h1.586l4.707-4.707C10.923 3.663 12 4.109 12 5v14c0 .891-1.077 1.337-1.707.707L5.586 15zM17 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2" />
+              </svg>
+            </button>
+
+            <!-- Tombol Laci Nomor Soal -->
+            <button
+              id="btn-open-drawer"
+              type="button"
+              class="flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-900 text-white text-xs font-semibold hover:bg-slate-800 active:scale-95 transition"
+            >
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2V6zM14 6a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2V6zM4 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2H6a2 2 0 01-2-2v-2zM14 16a2 2 0 012-2h2a2 2 0 012 2v2a2 2 0 01-2 2h-2a2 2 0 01-2-2v-2z" />
+              </svg>
+              <span class="hidden sm:inline">Soal</span>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <!-- Konten Soal -->
+      <main class="flex-1 p-4 sm:p-6 pb-28 overflow-y-auto">
+        <!-- Nomor & Badge Tipe Soal -->
+        <div class="flex items-center justify-between gap-2 mb-4">
+          <div class="flex items-center gap-2">
+            <span id="q-number-badge" class="inline-flex items-center justify-center px-3 py-1 rounded-xl bg-blue-600 text-white text-xs font-bold">
+              Soal No. 1
+            </span>
+            <span id="q-type-badge" class="inline-flex items-center px-2.5 py-1 rounded-xl bg-slate-100 text-slate-700 text-xs font-semibold">
+              Pilihan Ganda
+            </span>
+          </div>
+
+          <!-- Tombol Ragu-ragu -->
+          <button
+            id="btn-doubt"
+            type="button"
+            class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl border border-amber-200 bg-amber-50/70 text-amber-800 text-xs font-semibold hover:bg-amber-100 active:scale-95 transition"
+          >
+            <span id="doubt-dot" class="w-2.5 h-2.5 rounded-full border border-amber-500 bg-white"></span>
+            <span>Ragu-ragu</span>
+          </button>
+        </div>
+
+        <!-- Kartu Pertanyaan -->
+        <div class="rounded-2xl border border-slate-200 bg-white p-4 sm:p-5 shadow-card mb-4">
+          <p id="q-instruction" class="hidden text-xs font-semibold text-blue-600 mb-2"></p>
+          <div id="q-text" class="text-[15px] sm:text-base font-medium text-slate-900 leading-relaxed"></div>
+        </div>
+
+        <!-- Area Jawaban Dinamis -->
+        <div id="answer-container" class="space-y-3"></div>
+      </main>
+
+      <!-- Sticky Bottom Navigation -->
+      <footer class="sticky bottom-0 z-20 bg-white border-t border-slate-200 px-4 py-3 shadow-bar">
+        <div class="flex items-center justify-between gap-3">
+          <button
+            id="btn-prev"
+            type="button"
+            class="flex-1 py-3 px-4 rounded-2xl border border-slate-300 bg-white text-slate-700 font-semibold text-sm hover:bg-slate-50 disabled:opacity-40 disabled:pointer-events-none active:scale-[0.99] transition flex items-center justify-center gap-1.5"
+          >
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+            </svg>
+            <span>Sebelumnya</span>
+          </button>
+
+          <button
+            id="btn-next"
+            type="button"
+            class="flex-1 py-3 px-4 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-semibold text-sm shadow-sm active:scale-[0.99] transition flex items-center justify-center gap-1.5"
+          >
+            <span id="btn-next-label">Selanjutnya</span>
+            <svg id="btn-next-icon" class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </button>
+        </div>
+      </footer>
+    </section>
+
+    <!-- ==================== 3. HALAMAN HASIL & PEMBAHASAN ==================== -->
+    <section id="screen-result" class="hidden flex-1 flex flex-col p-4 sm:p-6 pb-12">
+      <!-- Header Hasil -->
+      <div class="flex items-center justify-between mb-4">
+        <div>
+          <span class="text-xs font-semibold uppercase tracking-wider text-blue-600">Laporan Hasil Ujian</span>
+          <h2 class="text-lg font-bold text-slate-900" id="res-student-title">Peserta Didik</h2>
+        </div>
+        <button
+          id="btn-restart-top"
+          type="button"
+          class="px-3.5 py-2 rounded-xl bg-blue-50 text-blue-700 hover:bg-blue-100 text-xs font-bold transition"
+        >
+          Ulangi Ujian
+        </button>
+      </div>
+
+      <!-- Score Card Utama -->
+      <div class="rounded-3xl bg-gradient-to-br from-blue-600 to-blue-700 text-white p-6 mb-5 shadow-md">
+        <div class="flex items-center justify-between gap-4">
+          <div>
+            <p class="text-blue-100 text-xs font-medium mb-1">Skor Akhir PSAS Seni Tari</p>
+            <div class="flex items-baseline gap-1.5">
+              <span id="res-score" class="text-4xl sm:text-5xl font-extrabold tracking-tight">0</span>
+              <span class="text-blue-200 text-sm font-semibold">/ 100</span>
+            </div>
+            <p id="res-predicate" class="mt-2 inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-semibold">
+              Predikat
+            </p>
+          </div>
+
+          <div class="text-right space-y-1.5 bg-white/10 rounded-2xl p-3.5 border border-white/15 text-xs">
+            <div>
+              <span class="text-blue-200 block text-[11px]">Waktu Pengerjaan</span>
+              <span id="res-time-used" class="font-bold font-mono text-sm">00:00</span>
+            </div>
+            <div class="pt-1 border-t border-white/15">
+              <span class="text-blue-200 block text-[11px]">Terjawab</span>
+              <span id="res-answered-count" class="font-bold text-sm">0 / 30</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ringkasan Per Bagian -->
+        <div class="grid grid-cols-4 gap-2 mt-5 pt-4 border-t border-white/15 text-center text-xs">
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="res-pg-stat" class="font-bold text-sm">0/20</div>
+            <div class="text-[10px] text-blue-100">PG</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="res-pgk-stat" class="font-bold text-sm">0/4</div>
+            <div class="text-[10px] text-blue-100">PGK</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="res-bs-stat" class="font-bold text-sm">0/4</div>
+            <div class="text-[10px] text-blue-100">B/S</div>
+          </div>
+          <div class="bg-white/10 rounded-xl p-2">
+            <div id="res-uraian-stat" class="font-bold text-sm">0/2</div>
+            <div class="text-[10px] text-blue-100">Uraian</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Catatan Koreksi Mandiri Uraian -->
+      <div class="rounded-2xl bg-blue-50 border border-blue-100 p-3.5 mb-5 flex items-start gap-3">
+        <div class="w-8 h-8 rounded-xl bg-blue-600 text-white flex items-center justify-center shrink-0 mt-0.5">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <div class="text-xs text-slate-700 leading-relaxed">
+          <strong class="text-slate-900">Info Penilaian Uraian (No. 29 & 30):</strong> Sistem otomatis mendeteksi kata kunci jawabanmu. Kamu juga dapat menekan tombol <span class="font-semibold text-blue-700">Koreksi Mandiri</span> pada pembahasan soal uraian di bawah untuk menyesuaikan skor akhir secara akurat.
+        </div>
+      </div>
+
+      <!-- Filter Pembahasan -->
+      <div class="flex items-center justify-between gap-2 mb-3">
+        <h3 class="text-sm font-bold text-slate-900">Pembahasan Lengkap (1–30)</h3>
+        <div class="flex gap-1.5">
+          <button type="button" data-filter="all" class="filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-blue-600 text-white">Semua</button>
+          <button type="button" data-filter="incorrect" class="filter-btn px-2.5 py-1 rounded-lg text-xs font-semibold bg-slate-100 text-slate-600">Perlu Review</button>
+        </div>
+      </div>
+
+      <!-- Daftar Pembahasan Soal 1-30 -->
+      <div id="review-list" class="space-y-4 mb-6"></div>
+
+      <!-- Tombol Ulangi Bawah -->
+      <button
+        id="btn-restart-bottom"
+        type="button"
+        class="w-full py-3.5 px-6 rounded-2xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm shadow-md transition"
+      >
+        Ulangi Latihan Soal PSAS
+      </button>
+    </section>
+
+    <!-- ==================== DRAWER NAVIGASI NOMOR SOAL ==================== -->
+    <div id="drawer-backdrop" class="hidden fixed inset-0 z-40 bg-slate-900/40 backdrop-blur-[1px] transition-opacity"></div>
+    <aside
+      id="nav-drawer"
+      class="hidden fixed inset-x-0 bottom-0 sm:inset-auto sm:top-1/2 sm:left-1/2 sm:-translate-x-1/2 sm:-translate-y-1/2 z-50 w-full max-w-lg bg-white rounded-t-3xl sm:rounded-3xl shadow-2xl border border-slate-200 p-5 max-h-[85vh] flex flex-col"
+    >
+      <div class="flex items-center justify-between pb-3 border-b border-slate-100">
+        <div>
+          <h3 class="text-base font-bold text-slate-900">Daftar Nomor Soal</h3>
+          <p class="text-xs text-slate-500">Ketuk nomor untuk berpindah cepat</p>
+        </div>
+        <button id="btn-close-drawer" type="button" class="p-2 rounded-xl bg-slate-100 text-slate-600 hover:bg-slate-200">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+
+      <!-- Legenda Status -->
+      <div class="flex flex-wrap items-center gap-3 py-3 text-[11px] font-medium text-slate-600">
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-blue-600 inline-block"></span> Sudah Dijawab</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded bg-amber-400 inline-block"></span> Ragu-ragu</span>
+        <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded border border-slate-300 bg-white inline-block"></span> Belum Dijawab</span>
+      </div>
+
+      <!-- Grid Nomor 1 - 30 -->
+      <div id="drawer-grid" class="grid grid-cols-6 gap-2 overflow-y-auto py-2 pr-1"></div>
+
+      <!-- Tombol Kumpulkan Ujian dari Drawer -->
+      <div class="pt-3 mt-2 border-t border-slate-100">
+        <button
+          id="btn-submit-drawer"
+          type="button"
+          class="w-full py-3 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm transition"
+        >
+          Selesai & Kumpulkan Jawaban
+        </button>
+      </div>
+    </aside>
+
+    <!-- ==================== MODAL KONFIRMASI KUMPULKAN ==================== -->
+    <div id="submit-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-[1px] flex items-center justify-center p-4">
+      <div class="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl border border-slate-100">
+        <div class="w-12 h-12 rounded-2xl bg-blue-50 text-blue-600 flex items-center justify-center mb-4">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <h3 class="text-lg font-bold text-slate-900 mb-1.5">Kumpulkan Jawaban Ujian?</h3>
+        <p id="submit-modal-desc" class="text-sm text-slate-600 leading-relaxed mb-5">
+          Pastikan seluruh jawabanmu sudah diperiksa sebelum mengakhiri ujian.
+        </p>
+        <div class="flex gap-2.5">
+          <button
+            id="btn-cancel-submit"
+            type="button"
+            class="flex-1 py-2.5 px-4 rounded-xl border border-slate-300 text-slate-700 font-semibold text-sm hover:bg-slate-50"
+          >
+            Periksa Lagi
+          </button>
+          <button
+            id="btn-confirm-submit"
+            type="button"
+            class="flex-1 py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 text-white font-bold text-sm"
+          >
+            Ya, Kumpulkan
+          </button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    /**
+     * ============================================================================
+     * BANK SOAL PSAS SENI TARI KELAS VIII (30 SOAL LENGKAP + PEMBAHASAN)
+     * ============================================================================
+     */
+    const QUESTIONS = [
+      // --- BAGIAN A: 20 PILIHAN GANDA (NO. 1 - 20) ---
+      {
+        id: 1,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Unsur utama dalam seni tari yang berfungsi sebagai media ungkap emosi dan ide penari melalui tubuh adalah...',
+        options: [
+          { key: 'A', text: 'Iringan musik' },
+          { key: 'B', text: 'Tata busana' },
+          { key: 'C', text: 'Gerak' },
+          { key: 'D', text: 'Properti' }
+        ],
+        correct: 'C',
+        explanation: 'Gerak merupakan unsur pokok/utama dalam seni tari yang digunakan penari untuk mengekspresikan ide, gagasan, dan emosi melalui anggota tubuh.'
+      },
+      {
+        id: 2,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Gerak tari yang sudah melalui proses pengolahan atau stilasi sehingga memiliki nilai keindahan dan makna disebut gerak...',
+        options: [
+          { key: 'A', text: 'Murni' },
+          { key: 'B', text: 'Maknawi' },
+          { key: 'C', text: 'Imitatif' },
+          { key: 'D', text: 'Stilatif' }
+        ],
+        correct: 'D',
+        explanation: 'Gerak stilatif adalah gerak yang telah mengalami proses pengolahan (penghalusan/pengayaan) dari bentuk aslinya sehingga mengandung nilai estetis (keindahan).'
+      },
+      {
+        id: 3,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Contoh gerak tari yang menirukan tingkah laku hewan atau alam secara langsung tanpa banyak diubah disebut gerak...',
+        options: [
+          { key: 'A', text: 'Maknawi' },
+          { key: 'B', text: 'Imitatif' },
+          { key: 'C', text: 'Murni' },
+          { key: 'D', text: 'Kontemporer' }
+        ],
+        correct: 'B',
+        explanation: 'Gerak imitatif berasal dari kata "imitasi" (meniru), yaitu gerak tari yang menirukan gerak hewan, tumbuhan, atau fenomena alam di sekitar.'
+      },
+      {
+        id: 4,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Gerak yang disusun semata-mata untuk mengutamakan keindahan bentuk gerak tanpa mengandung arti tertentu (seperti gerak menoleh atau mengayun tangan secara ritmis) termasuk gerak...',
+        options: [
+          { key: 'A', text: 'Maknawi' },
+          { key: 'B', text: 'Murni' },
+          { key: 'C', text: 'Dramatik' },
+          { key: 'D', text: 'Pantomim' }
+        ],
+        correct: 'B',
+        explanation: 'Gerak murni (pure movement) disusun hanya untuk memperoleh bentuk gerak yang indah dan ritmis tanpa memiliki maksud atau simbol arti tertentu.'
+      },
+      {
+        id: 5,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Dalam unsur pendukung tari, ruang yang berkaitan dengan area pentas yang dapat dijangkau oleh tubuh penari beserta propertinya disebut...',
+        options: [
+          { key: 'A', text: 'Ruang pribadi' },
+          { key: 'B', text: 'Ruang umum' },
+          { key: 'C', text: 'Ruang gerak' },
+          { key: 'D', text: 'Level rendah' }
+        ],
+        correct: 'C',
+        explanation: 'Ruang gerak mencakup volume dan jangkauan area pentas yang dilalui oleh tubuh penari serta properti saat melakukan gerakan.'
+      },
+      {
+        id: 6,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Penari yang melakukan gerakan berguling di lantai atau duduk bersimpuh di atas panggung sedang menggunakan level...',
+        options: [
+          { key: 'A', text: 'Tinggi' },
+          { key: 'B', text: 'Sedang' },
+          { key: 'C', text: 'Rendah' },
+          { key: 'D', text: 'Vertikal' }
+        ],
+        correct: 'C',
+        explanation: 'Level rendah ditunjukkan dengan posisi tubuh penari yang dekat atau menyentuh lantai panggung, seperti duduk bersimpuh, bersila, merangkak, atau berguling.'
+      },
+      {
+        id: 7,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Waktu dalam seni tari berhubungan erat dengan tempo, irama, dan durasi. Tempo cepat pada sebuah tarian umumnya memberikan kesan...',
+        options: [
+          { key: 'A', text: 'Sedih dan khidmat' },
+          { key: 'B', text: 'Tenang dan lambat' },
+          { key: 'C', text: 'Lincah, semangat, dan agresif' },
+          { key: 'D', text: 'Misterius dan sakral' }
+        ],
+        correct: 'C',
+        explanation: 'Tempo cepat dalam gerak tari menciptakan dinamika yang energik, lincah, bersemangat, gembira, atau agresif.'
+      },
+      {
+        id: 8,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Tenaga yang dikeluarkan penari untuk menghasilkan gerak yang tegas, bertenaga, dan penuh semangat biasanya menggunakan kualitas...',
+        options: [
+          { key: 'A', text: 'Ringan dan mengalir' },
+          { key: 'B', text: 'Kuat dan meledak/tegas' },
+          { key: 'C', text: 'Lemah dan lambat' },
+          { key: 'D', text: 'Melayang dan pasif' }
+        ],
+        correct: 'B',
+        explanation: 'Gerak tari yang gagah, tegas, dan penuh semangat membutuhkan intensitas tenaga yang kuat dan aksen gerak yang tegas/meledak.'
+      },
+      {
+        id: 9,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Pola lantai garis lurus ke depan dalam sebuah tarian sering memberikan kesan...',
+        options: [
+          { key: 'A', text: 'Lembut dan romantis' },
+          { key: 'B', text: 'Tegas, kuat, dan langsung pada tujuan' },
+          { key: 'C', text: 'Rumit dan penuh misteri' },
+          { key: 'D', text: 'Santai dan tidak terarah' }
+        ],
+        correct: 'B',
+        explanation: 'Pola lantai garis lurus (vertikal, horizontal, diagonal) secara psikologis menampilkan kesan tegas, kokoh, sederhana, dan langsung pada tujuan.'
+      },
+      {
+        id: 10,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Pola lantai melingkar atau lengkung dalam tari kelompok biasanya menggambarkan...',
+        options: [
+          { key: 'A', text: 'Perpecahan dan konflik' },
+          { key: 'B', text: 'Keakraban, kebersamaan, dan kelembutan' },
+          { key: 'C', text: 'Kekakuan dan kedisiplinan militer' },
+          { key: 'D', text: 'Ketegangan yang memuncak' }
+        ],
+        correct: 'B',
+        explanation: 'Garis lengkung atau lingkaran menyimbolkan kesatuan, keakraban, kebersamaan, kelembutan, dan ikatan harmonis antarpemain.'
+      },
+      {
+        id: 11,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Musik iringan tari yang berasal dari suara tubuh manusia seperti tepuk tangan, hentakan kaki, atau nyanyian disebut iringan...',
+        options: [
+          { key: 'A', text: 'Eksternal' },
+          { key: 'B', text: 'Internal' },
+          { key: 'C', text: 'Modern' },
+          { key: 'D', text: 'Elektronik' }
+        ],
+        correct: 'B',
+        explanation: 'Iringan internal adalah iringan musik yang bersumber dari anggota tubuh penari itu sendiri (contoh: Tari Saman dan Tari Kecak).'
+      },
+      {
+        id: 12,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Selendang, kipas, payung, dan tombak yang digunakan penari selama pertunjukan merupakan bagian dari...',
+        options: [
+          { key: 'A', text: 'Tata rias' },
+          { key: 'B', text: 'Properti tari' },
+          { key: 'C', text: 'Tata lampu' },
+          { key: 'D', text: 'Setting panggung' }
+        ],
+        correct: 'B',
+        explanation: 'Properti tari adalah alat atau perlengkapan yang dimainkan/digunakan oleh penari saat menari untuk mendukung gerak dan tema tarian.'
+      },
+      {
+        id: 13,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Fungsi tata rias dalam pertunjukan seni tari antara lain adalah...',
+        options: [
+          { key: 'A', text: 'Mengatur durasi pertunjukan' },
+          { key: 'B', text: 'Memperjelas karakter tokoh dan memperkuat ekspresi wajah di atas panggung' },
+          { key: 'C', text: 'Menentukan pola lantai penari' },
+          { key: 'D', text: 'Mengganti iringan musik' }
+        ],
+        correct: 'B',
+        explanation: 'Tata rias berfungsi mengubah tampilan wajah agar sesuai dengan karakter tokoh yang dibawakan serta mempertegas garis ekspresi wajah dari kejauhan.'
+      },
+      {
+        id: 14,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Tari kreasi baru adalah jenis tari yang...',
+        options: [
+          { key: 'A', text: 'Tidak boleh diubah sama sekali dari bentuk aslinya' },
+          { key: 'B', text: 'Dikembangkan dari bentuk tari tradisional atau modern dengan sentuhan inovasi baru' },
+          { key: 'C', text: 'Hanya boleh ditarikan oleh penari profesional' },
+          { key: 'D', text: 'Selalu menggunakan musik barat modern' }
+        ],
+        correct: 'B',
+        explanation: 'Tari kreasi baru lahir dari pengembangan dan inovasi koreografer terhadap tari tradisi yang sudah ada maupun gagasan gerak baru yang lebih segar.'
+      },
+      {
+        id: 15,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Tari kreasi yang masih berpijak kuat pada nilai-nilai tradisi daerah tertentu, baik pada gerak, musik, maupun busananya, disebut tari kreasi...',
+        options: [
+          { key: 'A', text: 'Non-tradisi' },
+          { key: 'B', text: 'Berpolakan tradisi' },
+          { key: 'C', text: 'Kontemporer' },
+          { key: 'D', text: 'Modern dance' }
+        ],
+        correct: 'B',
+        explanation: 'Tari kreasi berpolakan tradisi adalah garapan tari baru yang tetap berakar pada kaidah, ragam gerak, iringan, dan busana tradisi daerah.'
+      },
+      {
+        id: 16,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Tari yang mengutamakan kebebasan berekspresi, eksperimen gerak, dan sering merespons isu atau zaman kini tanpa terikat aturan baku tradisi disebut...',
+        options: [
+          { key: 'A', text: 'Tari rakyat' },
+          { key: 'B', text: 'Tari klasik' },
+          { key: 'C', text: 'Tari kontemporer' },
+          { key: 'D', text: 'Tari istana' }
+        ],
+        correct: 'C',
+        explanation: 'Tari kontemporer mengedepankan kebebasan berekspresi, eksplorasi tubuh tanpa batas pakem tradisi, dan sering mengangkat gagasan atau fenomena masa kini.'
+      },
+      {
+        id: 17,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Dalam merancang sebuah karya tari kreasi, langkah pertama yang paling tepat dilakukan setelah menentukan tema adalah...',
+        options: [
+          { key: 'A', text: 'Menjahit kostum mewah' },
+          { key: 'B', text: 'Mengeksplorasi gerak sesuai tema dan iringan' },
+          { key: 'C', text: 'Menyewa gedung pertunjukan besar' },
+          { key: 'D', text: 'Mencetak tiket penonton' }
+        ],
+        correct: 'B',
+        explanation: 'Setelah tema ditetapkan, langkah inti berikutnya dalam koreografi adalah melakukan eksplorasi gerak yang selaras dengan tema dan iringan musik.'
+      },
+      {
+        id: 18,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Proses mencari dan mencoba berbagai kemungkinan gerak berdasarkan rangsangan (gagasan, musik, atau benda) dalam penciptaan tari disebut...',
+        options: [
+          { key: 'A', text: 'Evaluasi' },
+          { key: 'B', text: 'Improvisasi' },
+          { key: 'C', text: 'Eksplorasi' },
+          { key: 'D', text: 'Komposisi' }
+        ],
+        correct: 'C',
+        explanation: 'Eksplorasi adalah tahap penjajakan dan pencarian berbagai kemungkinan ragam gerak melalui rangsangan visual, auditif, gagasan, maupun kinestetik.'
+      },
+      {
+        id: 19,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Spontanitas penari dalam menciptakan gerak baru secara langsung di tempat saat berlatih atau tampil disebut...',
+        options: [
+          { key: 'A', text: 'Eksplorasi' },
+          { key: 'B', text: 'Improvisasi' },
+          { key: 'C', text: 'Koreografi' },
+          { key: 'D', text: 'Publikasi' }
+        ],
+        correct: 'B',
+        explanation: 'Improvisasi adalah kebebasan dan spontanitas dalam menemukan atau mengembangkan variasi gerak secara langsung tanpa perencanaan kaku sebelumnya.'
+      },
+      {
+        id: 20,
+        type: 'pg',
+        typeLabel: 'Pilihan Ganda',
+        question: 'Keselarasan antara gerak tari, iringan musik, ekspresi wajah, dan busana dalam sebuah pertunjukan disebut...',
+        options: [
+          { key: 'A', text: 'Harmonisasi' },
+          { key: 'B', text: 'Variasi' },
+          { key: 'C', text: 'Deviasi' },
+          { key: 'D', text: 'Transisi' }
+        ],
+        correct: 'A',
+        explanation: 'Harmonisasi adalah keserasian dan keterpaduan antarunsur utama dan pendukung sehingga pertunjukan tari menjadi satu kesatuan yang utuh dan indah.'
+      },
+
+      // --- BAGIAN B: 4 PILIHAN GANDA KOMPLEKS (NO. 21 - 24) ---
+      {
+        id: 21,
+        type: 'pgk',
+        typeLabel: 'PG Kompleks',
+        instruction: 'Pilih lebih dari satu jawaban yang benar!',
+        question: 'Manakah pernyataan yang tepat mengenai unsur pendukung tari?',
+        options: [
+          { key: 'A', text: 'Tata busana harus mendukung gerak penari agar tidak menghambat ruang gerak.' },
+          { key: 'B', text: 'Musik iringan hanya berfungsi sebagai hiasan latar tanpa memengaruhi tempo gerak.' },
+          { key: 'C', text: 'Tata panggung dan pencahayaan membantu menciptakan suasana pertunjukan.' },
+          { key: 'D', text: 'Properti tari dapat menjadi bagian dari pengembangan motif gerak penari.' }
+        ],
+        correct: ['A', 'C', 'D'],
+        explanation: 'Pernyataan A, C, dan D benar. Pernyataan B salah karena musik iringan sangat berperan mengatur ritme, tempo, dan dinamika suasana gerak tari.'
+      },
+      {
+        id: 22,
+        type: 'pgk',
+        typeLabel: 'PG Kompleks',
+        instruction: 'Pilih lebih dari satu jawaban yang benar!',
+        question: 'Ciri-ciri tari kreasi baru ditunjukkan oleh pernyataan berikut...',
+        options: [
+          { key: 'A', text: 'Merupakan hasil inovasi atau pengembangan dari garapan tari yang sudah ada maupun gagasan baru.' },
+          { key: 'B', text: 'Selalu mempertahankan tata rias dan busana adat yang kaku tanpa perubahan.' },
+          { key: 'C', text: 'Menyesuaikan konsep garapan dengan konteks zaman atau kreativitas koreografer.' },
+          { key: 'D', text: 'Dapat ditarikan secara tunggal, berpasangan, maupun kelompok.' }
+        ],
+        correct: ['A', 'C', 'D'],
+        explanation: 'Pernyataan A, C, dan D adalah ciri tari kreasi baru. Pernyataan B salah karena tata rias dan busana tari kreasi bersifat fleksibel dan inovatif sesuai konsep garapan.'
+      },
+      {
+        id: 23,
+        type: 'pgk',
+        typeLabel: 'PG Kompleks',
+        instruction: 'Pilih lebih dari satu jawaban yang benar!',
+        question: 'Peran pola lantai dalam penyajian tari kelompok meliputi...',
+        options: [
+          { key: 'A', text: 'Mengatur perpindahan posisi penari agar komposisi panggung terlihat dinamis.' },
+          { key: 'B', text: 'Menghilangkan kebutuhan latihan kekompakan antarpenari.' },
+          { key: 'C', text: 'Memperkuat makna atau suasana yang ingin disampaikan koreografer.' },
+          { key: 'D', text: 'Membantu penonton membaca hubungan antarpenari di ruang pentas.' }
+        ],
+        correct: ['A', 'C', 'D'],
+        explanation: 'Pernyataan A, C, dan D benar. Pernyataan B salah karena pola lantai dalam tari kelompok justru membutuhkan latihan kekompakan dan ketepatan transisi antarpenari.'
+      },
+      {
+        id: 24,
+        type: 'pgk',
+        typeLabel: 'PG Kompleks',
+        instruction: 'Pilih lebih dari satu jawaban yang benar!',
+        question: 'Tahapan dalam proses berkarya tari meliputi...',
+        options: [
+          { key: 'A', text: 'Eksplorasi gerak dari rangsangan gagasan atau musik.' },
+          { key: 'B', text: 'Improvisasi untuk mencoba dan mengembangkan gerak secara spontan.' },
+          { key: 'C', text: 'Evaluasi/penyeleksian gerak untuk menyusun rangkaian tari yang padu.' },
+          { key: 'D', text: 'Mengabaikan latihan bersama agar gerakan tiap penari berbeda total.' }
+        ],
+        correct: ['A', 'B', 'C'],
+        explanation: 'Tahapan proses penciptaan tari mencakup eksplorasi, improvisasi, evaluasi/seleksi gerak, hingga komposisi (pembentukan). Pernyataan D salah karena latihan bersama wajib dilakukan agar tarian padu.'
+      },
+
+      // --- BAGIAN C: 4 SOAL BENAR / SALAH (NO. 25 - 28) ---
+      {
+        id: 25,
+        type: 'bs',
+        typeLabel: 'Benar / Salah',
+        instruction: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
+        question: 'Tentang gerak dan level tari:',
+        statements: [
+          {
+            text: 'Gerak maknawi adalah gerak yang memiliki arti atau maksud tertentu, seperti menirukan aktivitas sehari-hari yang distilasi.',
+            correct: true
+          },
+          {
+            text: 'Level tinggi dalam tari hanya dapat dicapai dengan cara melompat atau berjinjit.',
+            correct: false
+          },
+          {
+            text: 'Penggunaan level yang bervariasi membuat tampilan tari menjadi lebih hidup dan tidak monoton.',
+            correct: true
+          },
+          {
+            text: 'Gerak murni selalu menirukan gerakan hewan buas di hutan.',
+            correct: false
+          }
+        ],
+        explanation: '1) Benar (gerak maknawi memiliki arti tertentu). 2) Salah (level tinggi juga bisa dilakukan dengan berdiri tegak mengangkat lengan/properti tinggi). 3) Benar (variasi level memperkaya dinamika visual). 4) Salah (gerak murni mengutamakan keindahan bentuk tanpa makna tertentu, bukan meniru hewan).'
+      },
+      {
+        id: 26,
+        type: 'bs',
+        typeLabel: 'Benar / Salah',
+        instruction: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
+        question: 'Tentang ruang, waktu, dan tenaga:',
+        statements: [
+          {
+            text: 'Ruang pentas dapat dibagi menjadi arah hadap penari dan jalur perpindahan di panggung.',
+            correct: true
+          },
+          {
+            text: 'Tempo gerak tari harus selalu lambat agar penonton mudah melihat detail tangan.',
+            correct: false
+          },
+          {
+            text: 'Tenaga berkaitan dengan intensitas penggunaan otot saat melakukan gerak.',
+            correct: true
+          },
+          {
+            text: 'Iringan musik tidak memengaruhi ritme gerak penari sama sekali.',
+            correct: false
+          }
+        ],
+        explanation: '1) Benar. 2) Salah (tempo tari disesuaikan dengan karakter dan tema tarian, bisa cepat, sedang, maupun lambat). 3) Benar. 4) Salah (iringan musik menjadi patokan ketukan/ritme dan dinamika gerak penari).'
+      },
+      {
+        id: 27,
+        type: 'bs',
+        typeLabel: 'Benar / Salah',
+        instruction: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
+        question: 'Tentang tari kreasi dan kontemporer:',
+        statements: [
+          {
+            text: 'Tari kreasi berpolakan tradisi masih mengambil inspirasi atau akar gerak dari tari tradisi.',
+            correct: true
+          },
+          {
+            text: 'Tari kontemporer selalu menggunakan gamelan Jawa sebagai satu-satunya musik iringan.',
+            correct: false
+          },
+          {
+            text: 'Inovasi pada tari kreasi tetap perlu memperhatikan keselamatan dan kenyamanan gerak penari.',
+            correct: true
+          },
+          {
+            text: 'Semua tari kreasi baru dilarang menggunakan properti tradisional.',
+            correct: false
+          }
+        ],
+        explanation: '1) Benar. 2) Salah (tari kontemporer bebas menggunakan beragam instrumen, musik digital, maupun bunyi eksperimental). 3) Benar. 4) Salah (tari kreasi baru boleh menggunakan maupun memodifikasi properti tradisional sesuai konsep).'
+      },
+      {
+        id: 28,
+        type: 'bs',
+        typeLabel: 'Benar / Salah',
+        instruction: 'Tentukan Benar atau Salah untuk setiap pernyataan berikut!',
+        question: 'Tentang unsur pendukung pertunjukan tari:',
+        statements: [
+          {
+            text: 'Tata rias karakter digunakan untuk mengubah atau mempertegas watak tokoh yang dibawakan.',
+            correct: true
+          },
+          {
+            text: 'Busana tari yang terlalu sempit dan kaku dapat membatasi gerak kaki dan lengan penari.',
+            correct: true
+          },
+          {
+            text: 'Tata lampu hanya berfungsi menerangi area belakang panggung saja.',
+            correct: false
+          },
+          {
+            text: 'Properti yang tepat dapat memperkuat identitas atau tema sebuah tarian.',
+            correct: true
+          }
+        ],
+        explanation: '1) Benar. 2) Benar (busana tari harus ergonomis dan mendukung keluasan gerak). 3) Salah (tata lampu menerangi area pertunjukan, mengarahkan fokus ke penari, serta membangun suasana). 4) Benar.'
+      },
+
+      // --- BAGIAN D: 2 SOAL URAIAN (NO. 29 - 30) ---
+      {
+        id: 29,
+        type: 'uraian',
+        typeLabel: 'Uraian',
+        instruction: 'Tuliskan jawabanmu secara jelas dan lengkap pada kolom di bawah ini!',
+        question: 'Jelaskan perbedaan antara gerak murni dan gerak maknawi dalam seni tari, lalu berikan masing-masing 1 contoh geraknya!',
+        keywords: ['indah', 'keindahan', 'tanpa', 'makna', 'arti', 'maksud', 'distilasi', 'contoh', 'ayun', 'langkah', 'tanam', 'petik', 'sapa'],
+        rubric: 'Gerak murni adalah gerak yang disusun semata-mata untuk mengutamakan keindahan bentuk gerak tanpa mengandung arti atau maksud tertentu (contoh: gerak mengayun tangan ritmis, melangkah di tempat, atau menoleh). Sedangkan gerak maknawi adalah gerak yang memiliki arti atau maksud tertentu yang umumnya berasal dari aktivitas sehari-hari yang telah distilasi (contoh: gerak menanam padi, memetik teh, atau gerak menyapa/menyambut tamu).',
+        explanation: 'Perbedaan utama terletak pada ada tidaknya pesan/makna di balik gerak: gerak murni berfokus pada estetika bentuk gerak, sedangkan gerak maknawi menyampaikan pesan atau simbol tindakan tertentu.'
+      },
+      {
+        id: 30,
+        type: 'uraian',
+        typeLabel: 'Uraian',
+        instruction: 'Tuliskan rencana koreografi singkatmu mencakup 3 poin yang diminta!',
+        question: 'Kamu dan kelompokmu diminta membuat tari kreasi singkat bertema "Semangat Gotong Royong di Sekolah". Jelaskan secara singkat rencana kalian terkait: 1) Ide/motif gerak yang dikembangkan, 2) Pola lantai yang dipilih beserta alasannya, dan 3) Unsur pendukung (iringan atau properti) yang menunjang tema tersebut.',
+        keywords: ['gerak', 'bantu', 'angkat', 'sapu', 'pola', 'lingkar', 'lurus', 'diagonal', 'bersama', 'kompak', 'musik', 'iringan', 'properti', 'sapu', 'buku'],
+        rubric: '1) Ide/motif gerak: mengembangkan gerak maknawi saling membantu, mengangkat beban bersama, menyapu, atau menata buku yang distilasi dengan tempo ceria dan dinamis. 2) Pola lantai: kombinasi pola melingkar (melambangkan kebersamaan, keakraban, dan persatuan) serta pola garis lurus/diagonal (melambangkan kekompakan dan semangat kerja sama yang terarah). 3) Unsur pendukung: menggunakan musik iringan bertempo cepat/riang (seperti perkusi atau lagu daerah bertema kebersamaan) serta properti ringan yang aman seperti sapu lidi mini, kemoceng, atau buku.',
+        explanation: 'Penilaian mencakup kesesuaian dengan tema "Semangat Gotong Royong di Sekolah", kejelasan motif gerak, alasan pemilihan pola lantai, serta relevansi iringan/properti pendukung.'
+      }
+    ];
+
+    /**
+     * ============================================================================
+     * STATE APLIKASI & TIMER (90 MENIT = 5400 DETIK)
+     * ============================================================================
+     */
+    const TOTAL_SECONDS = 90 * 60; // 90:00
+    let currentIndex = 0;
+    let remainingSeconds = TOTAL_SECONDS;
+    let timerInterval = null;
+    let soundEnabled = true;
+    let studentName = '';
+    let isSubmitted = false;
+
+    // Menyimpan jawaban & status ragu-ragu
+    // answers[id]:
+    // - pg: 'A' | 'B' | 'C' | 'D'
+    // - pgk: ['A', 'C']
+    // - bs: [true, false, true, false]
+    // - uraian: 'string...'
+    let answers = {};
+    let doubts = {};
+    // Override nilai mandiri untuk soal uraian (29 & 30): null | 1 (benar penuh) | 0.5 (setengah) | 0 (belum tepat)
+    let uraianSelfScores = { 29: null, 30: null };
+
+    /**
+     * ============================================================================
+     * WEB AUDIO API (EFEK SUARA KLIK LEMBUT TANPA URL EKSTERNAL)
+     * ============================================================================
+     */
+    let audioCtx = null;
+    function playSoftClick(freq = 520, duration = 0.045) {
+      if (!soundEnabled) return;
+      try {
+        if (!audioCtx) {
+          audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+        }
+        if (audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(freq * 0.75, audioCtx.currentTime + duration);
+
+        gain.gain.setValueAtTime(0.06, audioCtx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start();
+        osc.stop(audioCtx.currentTime + duration);
+      } catch (e) {
+        // Abaikan jika browser memblokir audio
+      }
+    }
+
+    /**
+     * ============================================================================
+     * ELEMEN DOM UTAMA
+     * ============================================================================
+     */
+    const screenIntro = document.getElementById('screen-intro');
+    const screenQuiz = document.getElementById('screen-quiz');
+    const screenResult = document.getElementById('screen-result');
+
+    const studentNameInput = document.getElementById('student-name');
+    const btnStart = document.getElementById('btn-start');
+
+    const headerProgressText = document.getElementById('header-progress-text');
+    const headerProgressBar = document.getElementById('header-progress-bar');
+    const timerBox = document.getElementById('timer-box');
+    const timerDisplay = document.getElementById('timer-display');
+
+    const btnSound = document.getElementById('btn-sound');
+    const iconSoundOn = document.getElementById('icon-sound-on');
+    const iconSoundOff = document.getElementById('icon-sound-off');
+
+    const qNumberBadge = document.getElementById('q-number-badge');
+    const qTypeBadge = document.getElementById('q-type-badge');
+    const btnDoubt = document.getElementById('btn-doubt');
+    const doubtDot = document.getElementById('doubt-dot');
+    const qInstruction = document.getElementById('q-instruction');
+    const qText = document.getElementById('q-text');
+    const answerContainer = document.getElementById('answer-container');
+
+    const btnPrev = document.getElementById('btn-prev');
+    const btnNext = document.getElementById('btn-next');
+    const btnNextLabel = document.getElementById('btn-next-label');
+    const btnNextIcon = document.getElementById('btn-next-icon');
+
+    // Drawer & Modal
+    const btnOpenDrawer = document.getElementById('btn-open-drawer');
+    const btnCloseDrawer = document.getElementById('btn-close-drawer');
+    const drawerBackdrop = document.getElementById('drawer-backdrop');
+    const navDrawer = document.getElementById('nav-drawer');
+    const drawerGrid = document.getElementById('drawer-grid');
+    const btnSubmitDrawer = document.getElementById('btn-submit-drawer');
+
+    const submitModal = document.getElementById('submit-modal');
+    const submitModalDesc = document.getElementById('submit-modal-desc');
+    const btnCancelSubmit = document.getElementById('btn-cancel-submit');
+    const btnConfirmSubmit = document.getElementById('btn-confirm-submit');
+
+    /**
+     * ============================================================================
+     * FUNGSI UTILITAS STATUS JAWABAN & FORMAT WAKTU
+     * ============================================================================
+     */
+    function isQuestionAnswered(q) {
+      const ans = answers[q.id];
+      if (q.type === 'pg') {
+        return typeof ans === 'string' && ans.length > 0;
+      }
+      if (q.type === 'pgk') {
+        return Array.isArray(ans) && ans.length > 0;
+      }
+      if (q.type === 'bs') {
+        return Array.isArray(ans) && ans.length === 4 && ans.every(v => typeof v === 'boolean');
+      }
+      if (q.type === 'uraian') {
+        return typeof ans === 'string' && ans.trim().length > 0;
+      }
+      return false;
+    }
+
+    function getAnsweredCount() {
+      return QUESTIONS.filter(q => isQuestionAnswered(q)).length;
+    }
+
+    function formatTime(secs) {
+      const m = Math.floor(secs / 60);
+      const s = secs % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function updateProgressUI() {
+      const count = getAnsweredCount();
+      headerProgressText.textContent = `${count}/30 Dijawab`;
+      const pct = Math.round((count / QUESTIONS.length) * 100);
+      headerProgressBar.style.width = `${pct}%`;
+    }
+
+    /**
+     * ============================================================================
+     * TIMER UJIAN (90 MENIT)
+     * ============================================================================
+     */
+    function startTimer() {
+      clearInterval(timerInterval);
+      timerDisplay.textContent = formatTime(remainingSeconds);
+      timerInterval = setInterval(() => {
+        remainingSeconds--;
+        if (remainingSeconds <= 0) {
+          remainingSeconds = 0;
+          timerDisplay.textContent = '00:00';
+          clearInterval(timerInterval);
+          finishExam(true);
+          return;
+        }
+        timerDisplay.textContent = formatTime(remainingSeconds);
+
+        // Peringatan warna merah jika sisa waktu < 5 menit (300 detik)
+        if (remainingSeconds <= 300) {
+          timerBox.classList.remove('bg-blue-50', 'text-blue-700', 'border-blue-100');
+          timerBox.classList.add('bg-rose-50', 'text-rose-700', 'border-rose-200', 'animate-pulse');
+        }
+      }, 1000);
+    }
+
+    /**
+     * ============================================================================
+     * RENDER SOAL AKTIF
+     * ============================================================================
+     */
+    function renderQuestion() {
+      const q = QUESTIONS[currentIndex];
+
+      // Header nomor & tipe soal
+      qNumberBadge.textContent = `Soal No. ${q.id}`;
+      qTypeBadge.textContent = q.typeLabel;
+
+      // Badge warna per tipe
+      qTypeBadge.className = 'inline-flex items-center px-2.5 py-1 rounded-xl text-xs font-semibold ';
+      if (q.type === 'pg') qTypeBadge.className += 'bg-blue-50 text-blue-700';
+      else if (q.type === 'pgk') qTypeBadge.className += 'bg-indigo-50 text-indigo-700';
+      else if (q.type === 'bs') qTypeBadge.className += 'bg-sky-50 text-sky-700';
+      else qTypeBadge.className += 'bg-emerald-50 text-emerald-700';
+
+      // Status Ragu-ragu
+      const isDoubt = !!doubts[q.id];
+      if (isDoubt) {
+        btnDoubt.classList.remove('bg-amber-50/70', 'border-amber-200');
+        btnDoubt.classList.add('bg-amber-400', 'border-amber-500', 'text-slate-900');
+        doubtDot.classList.remove('bg-white');
+        doubtDot.classList.add('bg-slate-900');
+      } else {
+        btnDoubt.classList.add('bg-amber-50/70', 'border-amber-200');
+        btnDoubt.classList.remove('bg-amber-400', 'border-amber-500', 'text-slate-900');
+        doubtDot.classList.add('bg-white');
+        doubtDot.classList.remove('bg-slate-900');
+      }
+
+      // Instruksi & Teks Pertanyaan
+      if (q.instruction) {
+        qInstruction.textContent = q.instruction;
+        qInstruction.classList.remove('hidden');
+      } else {
+        qInstruction.classList.add('hidden');
+      }
+      qText.textContent = q.question;
+
+      // Render Input Jawaban sesuai tipe soal
+      answerContainer.innerHTML = '';
+
+      if (q.type === 'pg') {
+        const selected = answers[q.id] || null;
+        q.options.forEach(opt => {
+          const active = selected === opt.key;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border transition flex items-start gap-3 active:scale-[0.995] ${
+            active
+              ? 'border-blue-600 bg-blue-50/80 ring-2 ring-blue-600/20'
+              : 'border-slate-200 bg-white hover:border-blue-300 hover:bg-slate-50/70'
+          }`;
+          btn.innerHTML = `
+            <span class="w-7 h-7 rounded-xl flex items-center justify-center text-xs font-bold shrink-0 mt-0.5 transition ${
+              active ? 'bg-blue-600 text-white' : 'bg-slate-100 text-slate-700'
+            }">${opt.key}</span>
+            <span class="text-sm sm:text-[15px] leading-snug ${active ? 'font-semibold text-blue-950' : 'text-slate-800'}">${opt.text}</span>
+          `;
+          btn.addEventListener('click', () => {
+            playSoftClick(560);
+            answers[q.id] = opt.key;
+            updateProgressUI();
+            renderQuestion();
+          });
+          answerContainer.appendChild(btn);
+        });
+      } else if (q.type === 'pgk') {
+        const selectedArr = Array.isArray(answers[q.id]) ? answers[q.id] : [];
+        q.options.forEach(opt => {
+          const checked = selectedArr.includes(opt.key);
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = `w-full text-left p-3.5 sm:p-4 rounded-2xl border transition flex items-start gap-3 active:scale-[0.995] ${
+            checked
+              ? 'border-blue-600 bg-blue-50/80 ring-2 ring-blue-600/20'
+              : 'border-slate-200 bg-white hover:border-blue-300 hover:bg-slate-50/70'
+          }`;
+          btn.innerHTML = `
+            <span class="w-6 h-6 rounded-lg border flex items-center justify-center shrink-0 mt-0.5 transition ${
+              checked ? 'bg-blue-600 border-blue-600 text-white' : 'bg-white border-slate-300 text-transparent'
+            }">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.6" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+              </svg>
+            </span>
+            <div class="flex-1">
+              <span class="inline-block text-xs font-bold mr-1.5 ${checked ? 'text-blue-700' : 'text-slate-500'}">${opt.key}.</span>
+              <span class="text-sm sm:text-[15px] leading-snug ${checked ? 'font-semibold text-blue-950' : 'text-slate-800'}">${opt.text}</span>
+            </div>
+          `;
+          btn.addEventListener('click', () => {
+            playSoftClick(checked ? 420 : 600);
+            const currentSet = new Set(Array.isArray(answers[q.id]) ? answers[q.id] : []);
+            if (currentSet.has(opt.key)) currentSet.delete(opt.key);
+            else currentSet.add(opt.key);
+            answers[q.id] = Array.from(currentSet).sort();
+            updateProgressUI();
+            renderQuestion();
+          });
+          answerContainer.appendChild(btn);
+        });
+      } else if (q.type === 'bs') {
+        if (!Array.isArray(answers[q.id])) {
+          answers[q.id] = [null, null, null, null];
+        }
+        const currentBs = answers[q.id];
+
+        q.statements.forEach((st, idx) => {
+          const val = currentBs[idx]; // true | false | null
+          const row = document.createElement('div');
+          row.className = 'rounded-2xl border border-slate-200 bg-white p-3.5 sm:p-4 shadow-card';
+          row.innerHTML = `
+            <div class="flex items-start gap-2.5 mb-3">
+              <span class="w-6 h-6 rounded-lg bg-slate-100 text-slate-700 text-xs font-bold flex items-center justify-center shrink-0 mt-0.5">${idx + 1}</span>
+              <p class="text-sm text-slate-800 leading-relaxed">${st.text}</p>
+            </div>
+            <div class="grid grid-cols-2 gap-2 pl-8">
+              <button
+                type="button"
+                data-idx="${idx}"
+                data-val="true"
+                class="bs-btn py-2 px-3 rounded-xl text-xs font-bold border transition ${
+                  val === true
+                    ? 'bg-blue-600 border-blue-600 text-white shadow-sm'
+                    : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-blue-50 hover:border-blue-300'
+                }"
+              >
+                Benar
+              </button>
+              <button
+                type="button"
+                data-idx="${idx}"
+                data-val="false"
+                class="bs-btn py-2 px-3 rounded-xl text-xs font-bold border transition ${
+                  val === false
+                    ? 'bg-rose-600 border-rose-600 text-white shadow-sm'
+                    : 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-rose-50 hover:border-rose-300'
+                }"
+              >
+                Salah
+              </button>
+            </div>
+          `;
+          answerContainer.appendChild(row);
+        });
+
+        answerContainer.querySelectorAll('.bs-btn').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.getAttribute('data-idx'));
+            const boolVal = btn.getAttribute('data-val') === 'true';
+            playSoftClick(boolVal ? 600 : 480);
+            answers[q.id][idx] = boolVal;
+            updateProgressUI();
+            renderQuestion();
+          });
+        });
+      } else if (q.type === 'uraian') {
+        const currentText = answers[q.id] || '';
+        const wrapper = document.createElement('div');
+        wrapper.className = 'rounded-2xl border border-slate-200 bg-white p-4 shadow-card';
+        wrapper.innerHTML = `
+          <label for="uraian-input" class="block text-xs font-semibold text-slate-600 mb-2">
+            Jawaban Uraian (Soal No. ${q.id}):
+          </label>
+          <textarea
+            id="uraian-input"
+            rows="6"
+            placeholder="Ketik jawaban uraianmu dengan lengkap dan runtut di sini..."
+            class="w-full p-3.5 rounded-xl border border-slate-300 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 leading-relaxed"
+          >${currentText}</textarea>
+          <div class="flex items-center justify-between mt-2 text-[11px] text-slate-500">
+            <span>Jawaban otomatis tersimpan saat kamu mengetik.</span>
+            <span id="uraian-char-count">${currentText.length} karakter</span>
+          </div>
+        `;
+        answerContainer.appendChild(wrapper);
+
+        const textarea = document.getElementById('uraian-input');
+        const charCount = document.getElementById('uraian-char-count');
+        textarea.addEventListener('input', () => {
+          answers[q.id] = textarea.value;
+          charCount.textContent = `${textarea.value.length} karakter`;
+          updateProgressUI();
+        });
+      }
+
+      // Update Tombol Navigasi Bawah
+      btnPrev.disabled = currentIndex === 0;
+      if (currentIndex === QUESTIONS.length - 1) {
+        btnNextLabel.textContent = 'Selesai & Kumpulkan';
+        btnNext.classList.remove('bg-blue-600', 'hover:bg-blue-700');
+        btnNext.classList.add('bg-emerald-600', 'hover:bg-emerald-700');
+        btnNextIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />`;
+      } else {
+        btnNextLabel.textContent = 'Selanjutnya';
+        btnNext.classList.add('bg-blue-600', 'hover:bg-blue-700');
+        btnNext.classList.remove('bg-emerald-600', 'hover:bg-emerald-700');
+        btnNextIcon.innerHTML = `<path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />`;
+      }
+    }
+
+    /**
+     * ============================================================================
+     * DRAWER NAVIGASI NOMOR SOAL
+     * ============================================================================
+     */
+    function renderDrawerGrid() {
+      drawerGrid.innerHTML = '';
+      QUESTIONS.forEach((q, idx) => {
+        const answered = isQuestionAnswered(q);
+        const doubt = !!doubts[q.id];
+        const isCurrent = idx === currentIndex;
+
+        const cell = document.createElement('button');
+        cell.type = 'button';
+        let classes = 'h-11 rounded-xl text-xs font-bold border transition flex items-center justify-center relative ';
+
+        if (doubt) {
+          classes += 'bg-amber-400 border-amber-500 text-slate-900 ';
+        } else if (answered) {
+          classes += 'bg-blue-600 border-blue-600 text-white ';
+        } else {
+          classes += 'bg-white border-slate-300 text-slate-700 hover:bg-slate-50 ';
+        }
+
+        if (isCurrent) {
+          classes += 'ring-2 ring-offset-2 ring-slate-900 ';
+        }
+
+        cell.className = classes;
+        cell.textContent = q.id;
+        cell.addEventListener('click', () => {
+          playSoftClick(520);
+          currentIndex = idx;
+          closeDrawer();
+          renderQuestion();
+        });
+        drawerGrid.appendChild(cell);
+      });
+    }
+
+    function openDrawer() {
+      playSoftClick(540);
+      renderDrawerGrid();
+      drawerBackdrop.classList.remove('hidden');
+      navDrawer.classList.remove('hidden');
+    }
+
+    function closeDrawer() {
+      drawerBackdrop.classList.add('hidden');
+      navDrawer.classList.add('hidden');
+    }
+
+    /**
+     * ============================================================================
+     * MODAL KONFIRMASI & PERHITUNGAN SKOR AKHIR
+     * ============================================================================
+     */
+    function openSubmitModal() {
+      playSoftClick(560);
+      const answeredCount = getAnsweredCount();
+      const unanswered = QUESTIONS.length - answeredCount;
+      const doubtCount = Object.values(doubts).filter(Boolean).length;
+
+      let msg = `Kamu telah menjawab <strong>${answeredCount} dari 30 soal</strong>.`;
+      if (unanswered > 0) {
+        msg += ` Masih ada <span class="text-rose-600 font-semibold">${unanswered} soal belum dijawab</span>.`;
+      }
+      if (doubtCount > 0) {
+        msg += ` Terdapat <span class="text-amber-600 font-semibold">${doubtCount} soal ditandai ragu-ragu</span>.`;
+      }
+      msg += ' Yakin ingin mengakhiri dan melihat nilai?';
+
+      submitModalDesc.innerHTML = msg;
+      submitModal.classList.remove('hidden');
+    }
+
+    function closeSubmitModal() {
+      submitModal.classList.add('hidden');
+    }
+
+    /**
+     * Evaluasi otomatis tiap butir soal
+     * Bobot skor total = 100 poin:
+     * - PG (20 soal x 2.5 poin) = 50 poin
+     * - PG Kompleks (4 soal x 5 poin) = 20 poin (proporsional per opsi benar)
+     * - Benar/Salah (4 soal x 5 poin) = 20 poin (1.25 poin per pernyataan benar)
+     * - Uraian (2 soal x 5 poin) = 10 poin (deteksi kata kunci / koreksi mandiri)
+     */
+    function evaluateQuestion(q) {
+      const ans = answers[q.id];
+
+      if (q.type === 'pg') {
+        const isCorrect = ans === q.correct;
+        return {
+          earned: isCorrect ? 2.5 : 0,
+          max: 2.5,
+          status: isCorrect ? 'correct' : 'incorrect'
+        };
+      }
+
+      if (q.type === 'pgk') {
+        const selected = Array.isArray(ans) ? ans : [];
+        const correctSet = new Set(q.correct);
+        let hits = 0;
+        let wrongPicks = 0;
+        selected.forEach(k => {
+          if (correctSet.has(k)) hits++;
+          else wrongPicks++;
+        });
+        const rawRatio = Math.max(0, (hits - wrongPicks) / q.correct.length);
+        const earned = Number((rawRatio * 5).toFixed(2));
+        const isPerfect = hits === q.correct.length && wrongPicks === 0;
+        return {
+          earned,
+          max: 5,
+          status: isPerfect ? 'correct' : (earned > 0 ? 'partial' : 'incorrect')
+        };
+      }
+
+      if (q.type === 'bs') {
+        const userArr = Array.isArray(ans) ? ans : [null, null, null, null];
+        let correctCount = 0;
+        q.statements.forEach((st, idx) => {
+          if (userArr[idx] === st.correct) correctCount++;
+        });
+        const earned = (correctCount / 4) * 5;
+        return {
+          earned,
+          max: 5,
+          correctCount,
+          status: correctCount === 4 ? 'correct' : (correctCount > 0 ? 'partial' : 'incorrect')
+        };
+      }
+
+      if (q.type === 'uraian') {
+        // Jika pengguna sudah melakukan koreksi mandiri di halaman hasil
+        if (uraianSelfScores[q.id] !== null) {
+          const mult = uraianSelfScores[q.id];
+          const earned = mult * 5;
+          return {
+            earned,
+            max: 5,
+            status: mult === 1 ? 'correct' : (mult > 0 ? 'partial' : 'incorrect')
+          };
+        }
+
+        // Auto-grading berbasis kecocokan kata kunci & panjang jawaban
+        const text = (ans || '').toLowerCase().trim();
+        if (!text) {
+          return { earned: 0, max: 5, status: 'incorrect' };
+        }
+        let matchedKeywords = 0;
+        q.keywords.forEach(kw => {
+          if (text.includes(kw)) matchedKeywords++;
+        });
+
+        let mult = 0;
+        if (matchedKeywords >= 4 && text.length >= 35) mult = 1;
+        else if (matchedKeywords >= 2 || text.length >= 20) mult = 0.5;
+        else mult = 0.2;
+
+        return {
+          earned: Number((mult * 5).toFixed(2)),
+          max: 5,
+          status: mult === 1 ? 'correct' : 'partial'
+        };
+      }
+
+      return { earned: 0, max: 0, status: 'incorrect' };
+    }
+
+    function calculateResults() {
+      let totalEarned = 0;
+      let pgCorrect = 0;
+      let pgkPerfect = 0;
+      let bsPerfect = 0;
+      let uraianGood = 0;
+
+      QUESTIONS.forEach(q => {
+        const res = evaluateQuestion(q);
+        totalEarned += res.earned;
+
+        if (q.type === 'pg' && res.status === 'correct') pgCorrect++;
+        if (q.type === 'pgk' && res.status === 'correct') pgkPerfect++;
+        if (q.type === 'bs' && res.status === 'correct') bsPerfect++;
+        if (q.type === 'uraian' && res.earned >= 2.5) uraianGood++;
+      });
+
+      const finalScore = Math.min(100, Math.round(totalEarned));
+      return {
+        finalScore,
+        pgCorrect,
+        pgkPerfect,
+        bsPerfect,
+        uraianGood
+      };
+    }
+
+    function renderResults(filterMode = 'all') {
+      const stats = calculateResults();
+      const timeUsedSeconds = TOTAL_SECONDS - remainingSeconds;
+
+      document.getElementById('res-student-title').textContent = studentName || 'Peserta Didik Kelas VIII';
+      document.getElementById('res-score').textContent = stats.finalScore;
+      document.getElementById('res-time-used').textContent = formatTime(timeUsedSeconds);
+      document.getElementById('res-answered-count').textContent = `${getAnsweredCount()} / 30`;
+
+      document.getElementById('res-pg-stat').textContent = `${stats.pgCorrect}/20`;
+      document.getElementById('res-pgk-stat').textContent = `${stats.pgkPerfect}/4`;
+      document.getElementById('res-bs-stat').textContent = `${stats.bsPerfect}/4`;
+      document.getElementById('res-uraian-stat').textContent = `${stats.uraianGood}/2`;
+
+      const predEl = document.getElementById('res-predicate');
+      if (stats.finalScore >= 85) {
+        predEl.textContent = 'Sangat Baik (Lulus KKM)';
+      } else if (stats.finalScore >= 75) {
+        predEl.textContent = 'Baik (Lulus KKM)';
+      } else if (stats.finalScore >= 60) {
+        predEl.textContent = 'Cukup (Perlu Pengayaan)';
+      } else {
+        predEl.textContent = 'Perlu Belajar Lebih Giat';
+      }
+
+      // Render Daftar Review 1-30
+      const reviewList = document.getElementById('review-list');
+      reviewList.innerHTML = '';
+
+      QUESTIONS.forEach(q => {
+        const evalRes = evaluateQuestion(q);
+        if (filterMode === 'incorrect' && evalRes.status === 'correct') return;
+
+        const card = document.createElement('article');
+        card.className = 'rounded-2xl border border-slate-200 bg-white p-4 shadow-card';
+
+        let badgeClass = 'bg-rose-50 text-rose-700 border-rose-200';
+        let badgeText = 'Kurang Tepat';
+        if (evalRes.status === 'correct') {
+          badgeClass = 'bg-emerald-50 text-emerald-700 border-emerald-200';
+          badgeText = 'Benar';
+        } else if (evalRes.status === 'partial') {
+          badgeClass = 'bg-amber-50 text-amber-700 border-amber-200';
+          badgeText = 'Sebagian Benar';
+        }
+
+        let detailHTML = '';
+
+        if (q.type === 'pg') {
+          const userAns = answers[q.id];
+          const userOpt = q.options.find(o => o.key === userAns);
+          const corrOpt = q.options.find(o => o.key === q.correct);
+          detailHTML = `
+            <div class="space-y-1.5 text-xs mb-3">
+              <div class="p-2.5 rounded-xl ${userAns === q.correct ? 'bg-emerald-50 text-emerald-900' : 'bg-rose-50 text-rose-900'}">
+                <span class="font-bold">Jawabanmu:</span> ${userOpt ? `${userOpt.key}. ${userOpt.text}` : '<em>Tidak dijawab</em>'}
+              </div>
+              ${userAns !== q.correct ? `
+                <div class="p-2.5 rounded-xl bg-emerald-50 text-emerald-900">
+                  <span class="font-bold">Kunci Jawaban:</span> ${corrOpt.key}. ${corrOpt.text}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        } else if (q.type === 'pgk') {
+          const userArr = Array.isArray(answers[q.id]) ? answers[q.id] : [];
+          detailHTML = `<div class="space-y-1.5 text-xs mb-3">`;
+          q.options.forEach(opt => {
+            const isCorr = q.correct.includes(opt.key);
+            const isPicked = userArr.includes(opt.key);
+            let rowBg = 'bg-slate-50 text-slate-700';
+            let tag = '';
+            if (isCorr && isPicked) {
+              rowBg = 'bg-emerald-50 text-emerald-900 border border-emerald-200';
+              tag = '<span class="ml-1.5 font-bold text-emerald-700">[Benar & Dipilih]</span>';
+            } else if (isCorr && !isPicked) {
+              rowBg = 'bg-blue-50 text-blue-900 border border-blue-200';
+              tag = '<span class="ml-1.5 font-bold text-blue-700">[Kunci Benar]</span>';
+            } else if (!isCorr && isPicked) {
+              rowBg = 'bg-rose-50 text-rose-900 border border-rose-200';
+              tag = '<span class="ml-1.5 font-bold text-rose-700">[Pilihan Salah]</span>';
+            }
+            detailHTML += `<div class="p-2 rounded-xl ${rowBg}"><strong>${opt.key}.</strong> ${opt.text} ${tag}</div>`;
+          });
+          detailHTML += `</div>`;
+        } else if (q.type === 'bs') {
+          const userArr = Array.isArray(answers[q.id]) ? answers[q.id] : [null, null, null, null];
+          detailHTML = `<div class="space-y-1.5 text-xs mb-3">`;
+          q.statements.forEach((st, idx) => {
+            const uVal = userArr[idx];
+            const ok = uVal === st.correct;
+            const uLabel = uVal === null ? 'Kosong' : (uVal ? 'Benar' : 'Salah');
+            const cLabel = st.correct ? 'Benar' : 'Salah';
+            detailHTML += `
+              <div class="p-2.5 rounded-xl border ${ok ? 'bg-emerald-50/70 border-emerald-200' : 'bg-rose-50/70 border-rose-200'}">
+                <p class="text-slate-800 mb-1">${idx + 1}. ${st.text}</p>
+                <div class="flex flex-wrap gap-2 text-[11px]">
+                  <span class="font-semibold ${ok ? 'text-emerald-700' : 'text-rose-700'}">Jawabanmu: ${uLabel}</span>
+                  <span class="text-slate-400">•</span>
+                  <span class="font-bold text-blue-700">Kunci: ${cLabel}</span>
+                </div>
+              </div>
+            `;
+          });
+          detailHTML += `</div>`;
+        } else if (q.type === 'uraian') {
+          const userText = (answers[q.id] || '').trim();
+          const curSelf = uraianSelfScores[q.id];
+          detailHTML = `
+            <div class="space-y-2.5 text-xs mb-3">
+              <div class="p-3 rounded-xl bg-slate-50 border border-slate-200">
+                <span class="font-bold text-slate-700 block mb-1">Jawabanmu:</span>
+                <p class="text-slate-800 whitespace-pre-line">${userText || '<em>Tidak ada jawaban yang ditulis.</em>'}</p>
+              </div>
+              <div class="p-3 rounded-xl bg-emerald-50/80 border border-emerald-200">
+                <span class="font-bold text-emerald-800 block mb-1">Pedoman Penilaian / Jawaban Ideal:</span>
+                <p class="text-emerald-950 leading-relaxed">${q.rubric}</p>
+              </div>
+              <!-- Koreksi Mandiri Uraian -->
+              <div class="p-2.5 rounded-xl bg-blue-50/70 border border-blue-100 flex flex-wrap items-center justify-between gap-2">
+                <span class="font-semibold text-blue-900">Koreksi Mandiri:</span>
+                <div class="flex gap-1.5">
+                  <button type="button" data-qid="${q.id}" data-mult="1" class="self-grade-btn px-2.5 py-1 rounded-lg font-bold border transition ${curSelf === 1 ? 'bg-emerald-600 text-white border-emerald-600' : 'bg-white text-slate-700 border-slate-300'}">Sesuai (5 Poin)</button>
+                  <button type="button" data-qid="${q.id}" data-mult="0.5" class="self-grade-btn px-2.5 py-1 rounded-lg font-bold border transition ${curSelf === 0.5 ? 'bg-amber-500 text-white border-amber-500' : 'bg-white text-slate-700 border-slate-300'}">Sebagian (2.5)</button>
+                  <button type="button" data-qid="${q.id}" data-mult="0" class="self-grade-btn px-2.5 py-1 rounded-lg font-bold border transition ${curSelf === 0 ? 'bg-rose-600 text-white border-rose-600' : 'bg-white text-slate-700 border-slate-300'}">Belum (0)</button>
+                </div>
+              </div>
+            </div>
+          `;
+        }
+
+        card.innerHTML = `
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-0.5 rounded-lg bg-slate-900 text-white text-xs font-bold">No. ${q.id}</span>
+              <span class="text-xs font-semibold text-slate-500">${q.typeLabel}</span>
+            </div>
+            <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold border ${badgeClass}">
+              ${badgeText} (${evalRes.earned}/${evalRes.max})
+            </span>
+          </div>
+          <p class="text-sm font-semibold text-slate-900 leading-relaxed mb-3">${q.question}</p>
+          ${detailHTML}
+          <div class="p-3 rounded-xl bg-blue-50/60 border border-blue-100 text-xs text-slate-700 leading-relaxed">
+            <strong class="text-blue-800">Pembahasan:</strong> ${q.explanation}
+          </div>
+        `;
+        reviewList.appendChild(card);
+      });
+
+      if (reviewList.children.length === 0) {
+        reviewList.innerHTML = `
+          <div class="text-center p-8 rounded-2xl border border-slate-200 bg-slate-50 text-sm text-slate-600">
+            Luar biasa! Tidak ada soal yang perlu di-review karena semua jawabanmu sudah tepat.
+          </div>
+        `;
+      }
+
+      // Event listener tombol koreksi mandiri uraian
+      reviewList.querySelectorAll('.self-grade-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          playSoftClick(580);
+          const qid = Number(btn.getAttribute('data-qid'));
+          const mult = Number(btn.getAttribute('data-mult'));
+          uraianSelfScores[qid] = mult;
+          renderResults(filterMode);
+        });
+      });
+    }
+
+    function finishExam(isAuto = false) {
+      if (isSubmitted) return;
+      isSubmitted = true;
+      clearInterval(timerInterval);
+      closeDrawer();
+      closeSubmitModal();
+      playSoftClick(680, 0.12);
+
+      screenQuiz.classList.add('hidden');
+      screenResult.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+
+      renderResults('all');
+    }
+
+    function resetExam() {
+      playSoftClick(500);
+      currentIndex = 0;
+      remainingSeconds = TOTAL_SECONDS;
+      isSubmitted = false;
+      answers = {};
+      doubts = {};
+      uraianSelfScores = { 29: null, 30: null };
+
+      timerBox.classList.add('bg-blue-50', 'text-blue-700', 'border-blue-100');
+      timerBox.classList.remove('bg-rose-50', 'text-rose-700', 'border-rose-200', 'animate-pulse');
+
+      screenResult.classList.add('hidden');
+      screenQuiz.classList.add('hidden');
+      screenIntro.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    /**
+     * ============================================================================
+     * EVENT LISTENERS UTAMA
+     * ============================================================================
+     */
+    btnStart.addEventListener('click', () => {
+      playSoftClick(620, 0.08);
+      studentName = studentNameInput.value.trim();
+      screenIntro.classList.add('hidden');
+      screenQuiz.classList.remove('hidden');
+      updateProgressUI();
+      renderQuestion();
+      startTimer();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    btnSound.addEventListener('click', () => {
+      soundEnabled = !soundEnabled;
+      if (soundEnabled) {
+        iconSoundOn.classList.remove('hidden');
+        iconSoundOff.classList.add('hidden');
+        playSoftClick(600);
+      } else {
+        iconSoundOn.classList.add('hidden');
+        iconSoundOff.classList.remove('hidden');
+      }
+    });
+
+    btnDoubt.addEventListener('click', () => {
+      const q = QUESTIONS[currentIndex];
+      doubts[q.id] = !doubts[q.id];
+      playSoftClick(doubts[q.id] ? 440 : 540);
+      renderQuestion();
+    });
+
+    btnPrev.addEventListener('click', () => {
+      if (currentIndex > 0) {
+        playSoftClick(480);
+        currentIndex--;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+    });
+
+    btnNext.addEventListener('click', () => {
+      if (currentIndex < QUESTIONS.length - 1) {
+        playSoftClick(540);
+        currentIndex++;
+        renderQuestion();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else {
+        openSubmitModal();
+      }
+    });
+
+    btnOpenDrawer.addEventListener('click', openDrawer);
+    btnCloseDrawer.addEventListener('click', closeDrawer);
+    drawerBackdrop.addEventListener('click', closeDrawer);
+
+    btnSubmitDrawer.addEventListener('click', () => {
+      closeDrawer();
+      openSubmitModal();
+    });
+
+    btnCancelSubmit.addEventListener('click', closeSubmitModal);
+    btnConfirmSubmit.addEventListener('click', () => finishExam(false));
+
+    document.getElementById('btn-restart-top').addEventListener('click', resetExam);
+    document.getElementById('btn-restart-bottom').addEventListener('click', resetExam);
+
+    // Filter Pembahasan di Halaman Hasil
+    document.querySelectorAll('.filter-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        playSoftClick(520);
+        document.querySelectorAll('.filter-btn').forEach(b => {
+          b.classList.remove('bg-blue-600', 'text-white');
+          b.classList.add('bg-slate-100', 'text-slate-600');
+        });
+        btn.classList.add('bg-blue-600', 'text-white');
+        btn.classList.remove('bg-slate-100', 'text-slate-600');
+        renderResults(btn.getAttribute('data-filter'));
+      });
+    });
+
+    // Dukungan Keyboard Arrow Kiri/Kanan (saat tidak sedang mengetik di textarea/input)
+    document.addEventListener('keydown', e => {
+      if (screenQuiz.classList.contains('hidden')) return;
+      if (!navDrawer.classList.contains('hidden') || !submitModal.classList.contains('hidden')) return;
+      const tag = document.activeElement?.tagName;
+      if (tag === 'TEXTAREA' || tag === 'INPUT') return;
+
+      if (e.key === 'ArrowLeft' && currentIndex > 0) {
+        currentIndex--;
+        renderQuestion();
+      } else if (e.key === 'ArrowRight' && currentIndex < QUESTIONS.length - 1) {
+        currentIndex++;
+        renderQuestion();
+      }
+    });
+  </script>
+</body>
+</html>
+```
